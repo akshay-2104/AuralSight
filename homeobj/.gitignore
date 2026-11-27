@@ -1,0 +1,17 @@
+
+# Virtual environment
+yoloenv/
+
+# Dataset - do not upload
+images/
+labels/
+
+# YOLO training results
+runs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
